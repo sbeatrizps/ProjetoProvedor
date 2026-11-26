@@ -6,16 +6,16 @@ namespace ProvedorDomain
     {
         public Contrato Contrato { get; set; }
 
-        public string Tipo { get; set; } // Instalação, Suporte, Mudança de endereço, Cancelamento
+        public string Tipo { get; set; } 
 
         public string Descricao { get; set; }
 
         public DateTime DataAbertura { get; set; }
 
-        public DateTime? DataFechamento { get; set; } // nula enquanto estiver aberto
+        public DateTime? DataFechamento { get; set; }
 
-        public string Status { get; set; } // Aberto, Em atendimento, Concluído
+        public string Status { get; set; }
 
-        public string? Solucao { get; set; } // preenchida ao concluir
+        public string? Solucao { get; set; } 
     }
 }

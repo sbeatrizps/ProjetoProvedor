@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="ProvedorDomain/ProvedorDomain.csproj" />
+  <Project Path="ProvedorRepository/ProvedorRepository.csproj" Id="e3f4914b-d8a0-459b-a9f3-8be3dba44bd0" />
 </Solution>

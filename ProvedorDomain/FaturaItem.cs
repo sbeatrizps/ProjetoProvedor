@@ -6,8 +6,8 @@ namespace ProvedorDomain
     {
         public Fatura Fatura { get; set; }
 
-        public string Descricao { get; set; } // Mensalidade, Taxa de instalação, Desconto, Multa
+        public string Descricao { get; set; }
 
-        public decimal Valor { get; set; } // desconto entra negativo
+        public decimal Valor { get; set; } 
     }
 }

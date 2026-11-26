@@ -4,7 +4,7 @@ namespace ProvedorDomain
 {
     public class Equipamento : BaseEntity
     {
-        public string Tipo { get; set; } // Roteador, ONU
+        public string Tipo { get; set; } 
 
         public string Modelo { get; set; }
 
@@ -12,6 +12,6 @@ namespace ProvedorDomain
 
         public string Mac { get; set; }
 
-        public Contrato? Contrato { get; set; } // nulo = em estoque; preenchido = em comodato
+        public Contrato? Contrato { get; set; } 
     }
 }

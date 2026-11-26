@@ -6,7 +6,7 @@ namespace ProvedorDomain
     {
         public string Nome { get; set; }
 
-        public string Documento { get; set; } // CPF ou CNPJ
+        public string Documento { get; set; }
 
         public string Email { get; set; }
 

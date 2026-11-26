@@ -6,13 +6,13 @@ namespace ProvedorDomain
     {
         public string Nome { get; set; }
 
-        public int VelocidadeDownload { get; set; } // em Mbps
+        public int VelocidadeDownload { get; set; } 
 
-        public int VelocidadeUpload { get; set; } // em Mbps
+        public int VelocidadeUpload { get; set; }
 
-        public decimal Valor { get; set; } // mensalidade
+        public decimal Valor { get; set; } 
 
-        public string Tecnologia { get; set; } // Fibra, Rádio
+        public string Tecnologia { get; set; } 
 
         public bool Ativo { get; set; }
     }

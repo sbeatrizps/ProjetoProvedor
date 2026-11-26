@@ -12,10 +12,10 @@ namespace ProvedorDomain
 
         public int DiaVencimento { get; set; }
 
-        public decimal ValorMensal { get; set; } // valor combinado; pode diferir do valor atual do plano
+        public decimal ValorMensal { get; set; } 
 
         public string EnderecoInstalacao { get; set; }
 
-        public string Status { get; set; } // Ativo, Suspenso, Cancelado
+        public string Status { get; set; }
     }
 }

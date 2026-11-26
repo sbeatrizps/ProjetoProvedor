@@ -6,17 +6,17 @@ namespace ProvedorDomain
     {
         public Contrato Contrato { get; set; }
 
-        public DateTime Competencia { get; set; } // mês de referência
+        public DateTime Competencia { get; set; } 
 
         public DateTime DataVencimento { get; set; }
 
-        public DateTime? DataPagamento { get; set; } // nula enquanto não for paga
+        public DateTime? DataPagamento { get; set; } 
 
         public decimal ValorTotal { get; set; }
 
-        public string FormaPagamento { get; set; } // Boleto, PIX, Cartão
+        public string FormaPagamento { get; set; } 
 
-        public string Status { get; set; } // Aberta, Paga, Vencida, Cancelada
+        public string Status { get; set; }
 
         public List<FaturaItem> Itens { get; set; }
     }
