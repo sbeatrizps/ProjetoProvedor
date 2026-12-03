@@ -13,7 +13,7 @@ namespace ProvedorRepository.Mapping
             builder.HasOne(x => x.Contrato)
                 .WithMany()
                 .IsRequired(true);
-            builder.Property(x => x.Tipo)
+            builder.Property(x => x.Tipo) // Instalação, Suporte, Mudança de endereço, Cancelamento
                 .IsRequired(true)
                 .HasMaxLength(30);
             builder.Property(x => x.Descricao)
