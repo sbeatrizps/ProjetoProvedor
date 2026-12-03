@@ -13,22 +13,24 @@ namespace ProvedorRepository.Mapping
             builder.HasOne(x => x.Contrato)
                 .WithMany()
                 .IsRequired(true);
-            builder.Property(x => x.Tipo) // Instalação, Suporte, Mudança de endereço, Cancelamento
+            builder.Property(x => x.Tipo)
                 .IsRequired(true)
                 .HasMaxLength(30);
             builder.Property(x => x.Descricao)
                 .IsRequired(true)
                 .HasMaxLength(500);
             builder.Property(x => x.DataAbertura);
-            builder.Property(x => x.DataFechamento) 
+            builder.Property(x => x.DataFechamento)
                 .IsRequired(false);
-            builder.Property(x => x.Status) 
+            builder.Property(x => x.Status)
                 .IsRequired(true)
                 .HasMaxLength(20)
                 .HasDefaultValue("Aberto");
-            builder.Property(x => x.Solucao) 
+            builder.Property(x => x.Solucao)
                 .IsRequired(false)
                 .HasMaxLength(500);
+
+            builder.Navigation(x => x.Contrato).AutoInclude();
         }
     }
 }

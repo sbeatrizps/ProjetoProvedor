@@ -25,10 +25,13 @@ namespace ProvedorRepository.Mapping
             builder.Property(x => x.EnderecoInstalacao)
                 .IsRequired(true)
                 .HasMaxLength(200);
-            builder.Property(x => x.Status) 
+            builder.Property(x => x.Status)
                 .IsRequired(true)
                 .HasMaxLength(20)
                 .HasDefaultValue("Ativo");
+
+            builder.Navigation(x => x.Cliente).AutoInclude();
+            builder.Navigation(x => x.Plano).AutoInclude();
         }
     }
 }

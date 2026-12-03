@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ProvedorApp/ProvedorApp.csproj" Id="66e58b1f-9802-4640-947b-6968b6fc5d03" />
   <Project Path="ProvedorDomain/ProvedorDomain.csproj" />
   <Project Path="ProvedorRepository/ProvedorRepository.csproj" Id="e3f4914b-d8a0-459b-a9f3-8be3dba44bd0" />
   <Project Path="ProvedorService/ProvedorService.csproj" Id="621f4c5c-bc48-46e4-991c-37ea5a76c1c4" />

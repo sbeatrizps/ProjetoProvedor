@@ -10,7 +10,7 @@ namespace ProvedorRepository.Mapping
         {
             builder.ToTable("Equipamento");
             builder.HasKey(x => x.Id);
-            builder.Property(x => x.Tipo) 
+            builder.Property(x => x.Tipo)
                 .IsRequired(true)
                 .HasMaxLength(20);
             builder.Property(x => x.Modelo)
@@ -23,11 +23,13 @@ namespace ProvedorRepository.Mapping
                 .IsUnique();
             builder.Property(x => x.Mac)
                 .IsRequired(true)
-                .HasMaxLength(17); 
+                .HasMaxLength(17);
             builder.HasOne(x => x.Contrato)
                 .WithMany()
                 .IsRequired(false)
-                .OnDelete(DeleteBehavior.SetNull); 
+                .OnDelete(DeleteBehavior.SetNull);
+
+            builder.Navigation(x => x.Contrato).AutoInclude();
         }
     }
 }
