@@ -2,4 +2,5 @@
   <Project Path="ProvedorDomain/ProvedorDomain.csproj" />
   <Project Path="ProvedorRepository/ProvedorRepository.csproj" Id="e3f4914b-d8a0-459b-a9f3-8be3dba44bd0" />
   <Project Path="ProvedorService/ProvedorService.csproj" Id="621f4c5c-bc48-46e4-991c-37ea5a76c1c4" />
+  <Project Path="ProvedorTest/ProvedorTest.csproj" Id="eb3312f0-9e09-42ba-9951-7241ad0e43f3" />
 </Solution>
